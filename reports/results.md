@@ -1,4 +1,4 @@
-# Synthetic campaign · Expand
+# Synthetic data · Expand
 
 24,000 people. Minimum 6,745 per arm. Allocation test p = 0.100.
 

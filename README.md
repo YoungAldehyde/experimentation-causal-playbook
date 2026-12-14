@@ -1,12 +1,12 @@
 # Did the campaign cause more purchases?
 
-A product team wants to decide whether to send an email to everyone. This case study starts with a randomized holdout, checks who benefited and then asks what evidence would remain if rollout had been selective.
+A product team wants to decide whether to send an email to everyone. This exercise checks whether the email increased purchases, then asks how a team could study a rollout without random assignment.
 
-**Example decision — expand the campaign.** In this simulated test, about 10 additional people purchased per 1,000 assigned to email. The 95% interval runs from about 5 to 15 additional buyers. The visit and spending checks also passed. I would test narrower targeting separately.
+**Expand the campaign in this simulation.** In this simulated test, about 10 additional people purchased per 1,000 assigned to email. The 95% interval runs from about 5 to 15 additional buyers. The visit and spending checks also passed. A targeting policy needs its own experiment.
 
 ![Who responds first when people are ranked by predicted uplift](reports/chart.png)
 
-**[Read the decision and Qini curve](reports/results.md)** · [Fill in the PM readout](docs/experiment_readout_template.md) · [Open the notebooks](notebooks/)
+**[Read the decision and Qini curve](reports/results.md)** · [Fill in the PM readout](docs/experiment_readout_template.md) · [Campaign notebook](notebooks/campaign.ipynb) · [Rollout notebook](notebooks/rollouts.ipynb)
 
 | Decision | Method | Main risk |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ The default run generates a randomized campaign and a separate nonrandom app rol
 
 The one percentage point planning assumption belongs to this synthetic example. A lower base rate such as Hillstrom’s needs a separate effect threshold and sample-size calculation.
 
-For the [2008 MineThatData challenge by Kevin Hillstrom](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html), supply an authorized local copy with `python run.py --hillstrom data/hillstrom.csv`. The comparison retains Mens E-Mail and No E-Mail. The third arm is outside this prespecified contrast. The author published a challenge file. I could not verify a general redistribution license, so no records or mirrors are bundled. The app rollout remains synthetic.
+For the [2008 MineThatData challenge by Kevin Hillstrom](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html), supply an authorized local copy with `python run.py --hillstrom data/hillstrom.csv`. The comparison retains Mens E-Mail and No E-Mail. The third arm is outside this prespecified contrast. The repository includes no Hillstrom data. Check redistribution rights before sharing outputs. The app rollout remains synthetic.
 
 ## Run it
 
