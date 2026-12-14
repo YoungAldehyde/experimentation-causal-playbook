@@ -12,12 +12,14 @@ A product team wants to decide whether to send an email to everyone. This case s
 | --- | --- | --- |
 | Can we trust the split? | Sample size and assignment ratio checks | A logging problem can masquerade as lift. |
 | Should we expand? | Mean difference, confidence bounds, CUPED and guardrails | Adjusting for a post-send variable can bias the result. |
-| Who might benefit? | Prespecified history bands and a held-out T-learner | Segment noise and overfitting can reverse an apparent advantage. |
+| Who might benefit? | One exploratory split at 150 in prior spending and a held-out T-learner | Segment noise and overfitting can reverse an apparent advantage. |
 | What if rollout was selective? | Difference-in-differences, propensity matching or synthetic control | Trend breaks, unmeasured differences and poor donor fit each need separate diagnostics. |
 
 The default run generates a randomized campaign and a separate nonrandom app rollout. The two datasets answer different questions. [Assumptions and decision criteria](docs/design.md) explain which results can support a decision.
 
 ## Optional Hillstrom analysis
+
+The one percentage point planning assumption belongs to this synthetic example. A lower base rate such as Hillstrom’s needs a separate effect threshold and sample-size calculation.
 
 For the [2008 MineThatData challenge by Kevin Hillstrom](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html), supply an authorized local copy with `python run.py --hillstrom data/hillstrom.csv`. The comparison retains Mens E-Mail and No E-Mail. The third arm is outside this prespecified contrast. The author published a challenge file. I could not verify a general redistribution license, so no records or mirrors are bundled. The app rollout remains synthetic.
 

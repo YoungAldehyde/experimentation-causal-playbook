@@ -14,7 +14,7 @@ def main():
     parser.add_argument('--hillstrom')
     path = parser.parse_args().hillstrom
     d = hillstrom(path) if path else campaign()
-    label = 'Hillstrom' if path else 'Synthetic campaign'
+    label = 'Hillstrom' if path else 'Synthetic data'
     a = decision(d)
     out = Path('reports')
     out.mkdir(exist_ok=True)
@@ -33,6 +33,7 @@ def main():
     ax.plot(x,lift,label='T-learner',color='#126456')
     ax.plot(x,base,'--',label='Random order',color='grey')
     ax.set(xlabel='Fraction contacted',ylabel='Estimated additional purchases')
+    ax.set_title(label+' | Cumulative incremental purchases')
     ax.legend()
     fig.tight_layout()
     fig.savefig(out/'chart.png')
