@@ -2,6 +2,10 @@
 
 A product team wants to decide whether to send an email to everyone. This case study starts with a randomized holdout, checks who benefited and then asks what evidence would remain if rollout had been selective.
 
+**Example decision — expand the campaign.** In this simulated test, about 10 additional people purchased per 1,000 assigned to email. The 95% interval runs from about 5 to 15 additional buyers. The visit and spending checks also passed. I would test narrower targeting separately.
+
+![Who responds first when people are ranked by predicted uplift](reports/chart.png)
+
 **[Read the decision and Qini curve](reports/results.md)** · [Fill in the PM readout](docs/experiment_readout_template.md) · [Open the notebooks](notebooks/)
 
 | Decision | Method | Main risk |
